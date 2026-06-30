@@ -3,7 +3,7 @@
 * {
   margin: 0;
   padding: 0;
-  /* box-sizing:border-box; */
+  box-sizing: border-box;
   font-family: "Be Vietnam Pro", sans-serif;
   scroll-behavior: smooth;
 }
@@ -18,7 +18,7 @@
 }
 
 .container {
-  width: 1000px;
+  width: min(100%, 1000px);
   margin: 0 auto;
 }
 
@@ -69,7 +69,7 @@ a {
 }
 
 .hero-section {
-  width: 1000px;
+  width: min(100%, 1000px);
   position: relative;
   display: flex;
   justify-content: center;
@@ -117,9 +117,11 @@ a {
 }
 
 .pink-btn {
+  display: inline-block;
+  text-align: center;
   background-color: #e84949;
   width: 150px;
-  padding: 0.8rem 2.3rem;
+  padding: 0.8rem 1rem;
   color: white;
   font-size: 18px;
   box-shadow: 5px 5px 7px 0px #0000003f;
@@ -212,7 +214,7 @@ a {
 }
 @keyframes cubeRotate {
   0% {
-    transform: rotateY("0deg") translateY(0px);
+    transform: rotateY(0deg) translateY(0px);
   }
   50% {
     transform: rotate(180deg) translateY(-12px);
@@ -224,7 +226,7 @@ a {
 
 .icon-circle {
   z-index: 9;
-  left: 120;
+  left: 120px;
   bottom: 9rem;
   animation-name: shakeEffect;
   animation-duration: 6s;
@@ -234,8 +236,8 @@ a {
 
 .icon-zigzak {
   z-index: 9;
-  top: 1.5eem;
-  left: -0.3eem;
+  top: 1.5em;
+  left: -0.3em;
   animation: zigzagAnimation 5s ease-in infinite;
 }
 
@@ -265,7 +267,7 @@ a {
 }
 
 .project-container {
-  max-width: 1000px;
+  max-width: min(100%, 1000px);
   margin: 0 auto;
   padding: 3rem 0;
 
@@ -500,7 +502,7 @@ a {
 .skill-fade-text {
   position: absolute;
   font-size: 15em;
-  font-style: bold;
+  font-weight: bold;
   color: rgb(231, 231, 231);
   bottom: -34.5%;
   right: -25%;
@@ -534,7 +536,7 @@ a {
 
 .skill-heading {
   font-size: 50px;
-  font-style: bold;
+  font-weight: bold;
   color: var(--bgOrange);
   line-height: 50px;
 }
@@ -656,4 +658,107 @@ footer {
 .icon-wrapper {
   display: flex;
   gap: 1rem;
+}
+
+#btn {
+  width: 180px;
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    flex-direction: column;
+  }
+  .nav-items {
+    gap: 1.2rem;
+    padding: 1rem;
+  }
+  .hero-section {
+    flex-direction: column;
+    gap: 2rem;
+    margin: 2rem auto;
+    padding-bottom: 5rem;
+  }
+  .hero-section-heading {
+    font-size: 28px;
+  }
+  .hero-section-sub-heading {
+    min-height: 90px;
+    font-size: 32px;
+  }
+  .hero-section-description,
+  .skill-subHeading {
+    width: 100%;
+    text-align: left;
+  }
+  .fadded-text {
+    bottom: 0;
+    left: 0;
+    font-size: 3rem;
+  }
+  .user-image img {
+    max-width: 100%;
+  }
+  .project-container {
+    margin: 0;
+  }
+  .project-card {
+    height: auto;
+  }
+  .project-content,
+  .project-card:hover .project-content {
+    position: relative;
+    padding: 1.5rem;
+    scale: 1;
+    transform: none;
+  }
+  .project-heading {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+  .skills-container {
+    flex-direction: column;
+    margin: 3rem auto;
+    padding: 1.2rem;
+  }
+  .skill-container-left,
+  .skill-container-right {
+    width: 100%;
+  }
+  .skill-fade-text {
+    display: none;
+  }
+  .blob-style {
+    max-width: 100%;
+  }
+  .skills-logo {
+    width: 60px;
+  }
+  .contactus-heading {
+    font-size: 2.5rem;
+  }
+  .contactus-sub-heading {
+    font-size: 1.3rem;
+  }
+  .contactus-form-container .container {
+    padding: 0 1.2rem;
+  }
+  .form {
+    width: 100%;
+    margin: 1rem 0;
+  }
+  .formfield {
+    padding: 0 1rem;
+  }
+  .formfield-textarea {
+    padding-top: 1rem;
+  }
+  footer {
+    padding: 2rem 1rem 5rem;
+  }
+  .footer-wrapper {
+    flex-direction: column;
+  }
+  .footer-faded-text {
+    font-size: 3rem;
+  }
 }
