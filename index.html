@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
-    <title>Portfolio New</title>
+    <meta name="description" content="Portfolio of Kunal Singh, software developer." />
+    <title>Kunal Singh | Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   </head>
   <body>
@@ -38,10 +39,10 @@
             you'll learn about my journey as a software developer.
           </div>
 
-          <div class="pink-btn" id="btn">Hire Me</div>
+          <a class="pink-btn" id="btn" href="#contactme">Hire Me</a>
         </div>
 
-        <div class="hero-ection-right">
+        <div class="hero-section-right">
           <div class="absolute icons icon-dots">
             <img src="./images/userAsset/dots.png" alt="" />
           </div>
@@ -123,17 +124,10 @@
               </div>
               <h1 class="project-heading">Tint & orange</h1>
               <div class="project-sub-heading">
-                It is a car modification company which provide you sheets to
-                protect your car from scartch.
+                It is a car modification company that provides sheets to
+                protect your car from scratches.
               </div>
               <div class="btn-grp">
-                <button class="pink-btn btn-project">Read More</button>
-                <a href="">
-                  <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                </a>
-                <a href="">
-                  <i title="Live Link" class="fa-solid fa-link icon"></i>
-                </a>
               </div>
             </div>
           </div>
@@ -173,16 +167,12 @@
                 It's a website that has been designed to mimic the design of the
                 popular chat and voice communication platform, Discord. This
                 project helped me to improve my skills in web development and
-                showcased my ability to replicate a well- known platform,
+                showcased my ability to replicate a well-known platform,
                 demonstrating my attention to detail and my understanding.
               </p>
               <div class="btn-group">
-                <button class="pink-btn btn-project">Read More</button>
-                <a href="https://github.com/Indra-S/Discord-Clone">
-                  <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                </a>
-                <a href="https://discordwebapp.netlify.app/">
-                  <i title="Live Link" class="fa-solid fa-link icon"></i>
+                <a href="https://github.com/72897/Discord_Clone" target="_blank" rel="noreferrer">
+                  <i title="Code on GitHub" class="fa-brands fa-github icon"></i>
                 </a>
               </div>
             </div>
@@ -226,12 +216,8 @@
                 letters, numbers, and special characters.
               </p>
               <div class="btn-group">
-                <button class="pink-btn btn-project">Read More</button>
-                <a href="https://github.com/Indra-S/Password-Generator">
-                  <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                </a>
-                <a href="https://rnd-passwordgenerator.netlify.app/">
-                  <i title="Live Link" class="fa-solid fa-link icon"></i>
+                <a href="https://github.com/72897/port_passwordgenerator" target="_blank" rel="noreferrer">
+                  <i title="Code on GitHub" class="fa-brands fa-github icon"></i>
                 </a>
               </div>
             </div>
@@ -270,12 +256,8 @@
                 It also includes feature like search function.
               </p>
               <div class="btn-group">
-                <button class="pink-btn btn-project">Read More</button>
-                <a href="https://github.com/Indra-S/Weather-App">
-                  <i title="GitHubLink" class="fa-brands fa-github icon"></i>
-                </a>
-                <a href="https://indra-s.github.io/Weather-App/">
-                  <i title="Live Link" class="fa-solid fa-link icon"></i>
+                <a href="https://github.com/72897/port_weatherapp" target="_blank" rel="noreferrer">
+                  <i title="Code on GitHub" class="fa-brands fa-github icon"></i>
                 </a>
               </div>
             </div>
@@ -289,30 +271,22 @@
           <h2 class="skill-heading">
             <span class="caps">M</span>e and
             <br />
-            MyTech Stack
+            My Tech Stack
           </h2>
           <br />
 
           <div class="skill-subHeading">
             <p>
               Hello Everyone My name is Kunal Singh. I am a passionate B.Tech
-              fresher with expertise in Front-end(HTML, CSS, JavaScript), and
-              Back-end(Node.js,Mongoose,React.js). Eager to contribute
+              fresher with expertise in Front-end (HTML, CSS, JavaScript, React.js) and
+              Back-end (Node.js, Mongoose). Eager to contribute
               innovative ideas, learn from challenges, and apply technical
               skills to create dynamic web solutions.
             </p>
             <br />
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
-              commodi reprehenderit, qui autem amet neque optio voluptates
-              aperiam. Alias beatae quaerat nam in saepe ducimus repellendus
-              iure fugit, dolor aliquam.
-            </p>
-            <br />
-            <p>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse,
-              eum. Aliquid expedita minus voluptas repellendus laborum nulla
-              nihil molestiae et.
+              I like to build a complete feature myself: the page people see,
+              the API behind it and the database that keeps the data.
             </p>
             <br />
           </div>
@@ -361,30 +335,30 @@
           </h3>
 
           <div class="contactus-form-container">
-            <form class="form" action="">
+            <form class="form" id="contact-form">
               <div class="formfield-container">
                 <input
                   type="text"
                   class="formfield"
-                  name="name"
+                  name="name" aria-label="Name" required
                   placeholder="Enter your name"
                 />
                 <input
                   type="email"
                   class="formfield"
-                  name="email"
-                  id=""
+                  name="email" aria-label="Email" required
+                 
                   placeholder="Enter your email address"
                 />
                 <input
                   type="text"
                   class="formfield"
-                  name="subject"
+                  name="subject" aria-label="Subject" required
                   placeholder="Enter your subject"
                 />
                 <textarea
-                  name="message"
-                  id=""
+                  name="message" aria-label="Message" required
+                 
                   cols="30"
                   rows="10"
                   class="formfield formfield-textarea"
@@ -398,6 +372,7 @@
                   ></i>
                 </button>
               </div>
+              <p id="contact-note" role="status"></p>
             </form>
           </div>
         </div>
@@ -413,11 +388,10 @@
               <div><a href="#contactme">Contact me</a></div>
             </div>
             <div class="icon-wrapper">
-              <i class="fa-brands fa-linkedin icon"></i>
-              <i class="fa-brands fa-github icon"></i>
-              <i class="fa-brands fa-twitter icon"></i>
-              <i class="fa-brands fa-instagram icon"></i>
-              <i class="fa-regular fa-envelope icon"></i>
+              <a href="https://www.linkedin.com/in/kunal-singh-454368289/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin icon"></i></a>
+              <a href="https://github.com/72897" aria-label="GitHub"><i class="fa-brands fa-github icon"></i></a>
+              <a href="https://www.instagram.com/kunal26_7" aria-label="Instagram"><i class="fa-brands fa-instagram icon"></i></a>
+              <a href="mailto:kunalsingh203001@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope icon"></i></a>
             </div>
           </div>
         </div>
@@ -439,6 +413,15 @@
         typeSpeed: 100,
         backSpeed: 80,
         backDelay: 1000,
+      });
+
+      // There is no server, so the message opens in the visitor's mail program
+      document.getElementById("contact-form").addEventListener("submit", (event) => {
+        event.preventDefault();
+        const { name, email, subject, message } = Object.fromEntries(new FormData(event.target));
+        const body = `${message}\n\n${name}\n${email}`;
+        window.location.href = `mailto:kunalsingh203001@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        document.getElementById("contact-note").textContent = "Your mail program opens with the message. Press send there.";
       });
     </script>
   </body>
